@@ -43,10 +43,9 @@ export default defineConfig({
       text: 'このページを編集'
     },
     lastUpdated: {
-      text: 'Updated at',
       formatOptions: {
-        dateStyle: 'full',
-        timeStyle: 'medium'
+        dateStyle: 'short',
+        timeStyle: 'short'
       }
     },
     search: {
