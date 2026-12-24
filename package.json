@@ -5,7 +5,7 @@
   "private": true,
   "engines": {
     "node": "24.24.0",
-    "bun": "1.4.5"
+    "bun": "1.5.0"
   },
   "devEngines": {
     "runtime": {
@@ -27,5 +27,5 @@
     "docs:build": "vitepress build docs",
     "docs:preview": "vitepress preview docs"
   },
-  "packageManager": "bun@1.4.5"
+  "packageManager": "bun@1.5.0"
 }
