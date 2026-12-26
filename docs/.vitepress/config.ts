@@ -4,7 +4,7 @@ import { defineConfig } from 'vitepress'
 export default defineConfig({
   title: "Katsu Documentation",
   description: "Katsuのドキュメントサイト",
-  base: '/VitePress/',
+  base: '/test_VitePress/',
   lang: 'ja-JP',
   locales: {
     root: {
@@ -34,12 +34,12 @@ export default defineConfig({
     ],
 
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/katsu996/VitePress' }
+      { icon: 'github', link: 'https://github.com/katsu996/test_VitePress' }
     ],
 
     i18n: true,
     editLink: {
-      pattern: 'https://github.com/katsu996/VitePress/edit/main/docs/:path',
+      pattern: 'https://github.com/katsu996/test_VitePress/edit/main/docs/:path',
       text: 'このページを編集'
     },
     lastUpdated: {
